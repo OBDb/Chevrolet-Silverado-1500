@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     SILVERADO1500_M_CTRL_MODULE_V: 13.842
   response: '7E8056200423612'
+- expected_values:
+    SILVERADO1500_M_CTRL_MODULE_V: 15.313
+  response: 7E8056200423BD1
