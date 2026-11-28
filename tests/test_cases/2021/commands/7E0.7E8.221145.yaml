@@ -10,6 +10,9 @@ test_cases:
     SILVERADO1500_HEATED_OXYGEN_SENS: 11
   response: 7E8046211450B
 - expected_values:
+    SILVERADO1500_HEATED_OXYGEN_SENS: 54
+  response: '7E80462114536'
+- expected_values:
     SILVERADO1500_HEATED_OXYGEN_SENS: 136
   response: '7E80462114588'
 - expected_values:

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SILVERADO1500_ACTIVE_GRILLE_COLD_T: 0
   response: 7E80462239B00
+- expected_values:
+    SILVERADO1500_ACTIVE_GRILLE_COLD_T: 24
+  response: 7E80462239B18

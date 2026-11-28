@@ -7,6 +7,9 @@ test_cases:
     SILVERADO1500_INJECTOR_DUTY_CYCLE_BANK_2: 0.975
   response: 7E8056212C40041
 - expected_values:
+    SILVERADO1500_INJECTOR_DUTY_CYCLE_BANK_2: 0.99
+  response: 7E8056212C40042
+- expected_values:
     SILVERADO1500_INJECTOR_DUTY_CYCLE_BANK_2: 1.02
   response: 7E8056212C40044
 - expected_values:

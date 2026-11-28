@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     SILVERADO1500_EOP_7E0: 320
   response: '7E80462234550'
+- expected_values:
+    SILVERADO1500_EOP_7E0: 456
+  response: '7E80462234572'

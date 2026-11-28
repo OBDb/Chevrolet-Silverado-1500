@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     SILVERADO1500_IGN_1_V: 13.8
   response: 7E8046211418A
+- expected_values:
+    SILVERADO1500_IGN_1_V: 15.2
+  response: '7E80462114198'

@@ -4,6 +4,9 @@ test_cases:
     SILVERADO1500_COOLING_FAN_CMD: 0
   response: '7E80462381200'
 - expected_values:
+    SILVERADO1500_COOLING_FAN_CMD: 9.80392
+  response: '7E80462381219'
+- expected_values:
     SILVERADO1500_COOLING_FAN_CMD: 10.58824
   response: 7E8046238121B
 - expected_values:

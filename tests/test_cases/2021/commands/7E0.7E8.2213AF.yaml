@@ -4,6 +4,9 @@ test_cases:
     SILVERADO1500_COOLING_FAN_MOTOR_CMD: 0
   response: 7E8046213AF00
 - expected_values:
+    SILVERADO1500_COOLING_FAN_MOTOR_CMD: 9.80392
+  response: 7E8046213AF19
+- expected_values:
     SILVERADO1500_COOLING_FAN_MOTOR_CMD: 10.58824
   response: 7E8046213AF1B
 - expected_values:

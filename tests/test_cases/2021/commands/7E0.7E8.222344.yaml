@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     SILVERADO1500_EOP_ABS: 416
   response: '7E80462234468'
+- expected_values:
+    SILVERADO1500_EOP_ABS: 556
+  response: 7E8046223448B
