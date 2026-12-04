@@ -7,5 +7,8 @@ test_cases:
     SILVERADO1500_14V_POWER_MODULE_V: 13.8
   response: 7E804621C478A
 - expected_values:
+    SILVERADO1500_14V_POWER_MODULE_V: 13.9
+  response: 7E804621C478B
+- expected_values:
     SILVERADO1500_14V_POWER_MODULE_V: 14.3
   response: 7E804621C478F

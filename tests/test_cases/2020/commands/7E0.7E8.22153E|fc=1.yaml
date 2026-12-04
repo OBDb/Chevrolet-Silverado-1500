@@ -4,5 +4,5 @@ test_cases:
     SILVERADO1500_EOT_DA11: 26
   response: 7E80462153E42
 - expected_values:
-    SILVERADO1500_EOT_DA11: 94
-  response: 7E80462153E86
+    SILVERADO1500_EOT_DA11: 95
+  response: 7E80462153E87

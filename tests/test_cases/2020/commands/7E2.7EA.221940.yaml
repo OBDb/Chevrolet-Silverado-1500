@@ -4,5 +4,5 @@ test_cases:
     SILVERADO1500_ATF_T: 25
   response: 7EA0462194041
 - expected_values:
-    SILVERADO1500_ATF_T: 58
-  response: 7EA0462194062
+    SILVERADO1500_ATF_T: 68
+  response: 7EA046219406C
