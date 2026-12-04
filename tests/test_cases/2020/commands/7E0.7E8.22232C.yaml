@@ -4,6 +4,12 @@ test_cases:
     SILVERADO1500_AIR_TEMP_AMBIENT_2: 10
   response: 7E80462232C32
 - expected_values:
+    SILVERADO1500_AIR_TEMP_AMBIENT_2: 20
+  response: 7E80462232C3C
+- expected_values:
+    SILVERADO1500_AIR_TEMP_AMBIENT_2: 21
+  response: 7E80462232C3D
+- expected_values:
     SILVERADO1500_AIR_TEMP_AMBIENT_2: 26
   response: 7E80462232C42
 - expected_values:
