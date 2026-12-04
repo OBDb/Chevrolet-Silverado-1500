@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SILVERADO1500_MIL_CAUSE: 21
   response: 7E80462135F15
+- expected_values:
+    SILVERADO1500_MIL_CAUSE: 151
+  response: 7E80462135F97
