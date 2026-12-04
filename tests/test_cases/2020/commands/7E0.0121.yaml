@@ -7,5 +7,8 @@ test_cases:
     MIL_DIST: 58
   response: 7E8044121003A
 - expected_values:
+    MIL_DIST: 85
+  response: '7E80441210055'
+- expected_values:
     MIL_DIST: 116
   response: '7E80441210074'
