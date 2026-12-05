@@ -1,0 +1,17 @@
+command_id: DA11.2AF111.22005E|fc=1,c=14
+test_cases:
+- expected_values:
+    SILVERADO1500_FUEL_RATE_DA11: 0
+  response: 142AF1110562005E0000
+- expected_values:
+    SILVERADO1500_FUEL_RATE_DA11: 1.5
+  response: 142AF1110562005E001E
+- expected_values:
+    SILVERADO1500_FUEL_RATE_DA11: 1.55
+  response: 142AF1110562005E001F
+- expected_values:
+    SILVERADO1500_FUEL_RATE_DA11: 1.6
+  response: 142AF1110562005E0020
+- expected_values:
+    SILVERADO1500_FUEL_RATE_DA11: 1.85
+  response: 142AF1110562005E0025
