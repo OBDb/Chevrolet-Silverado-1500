@@ -9,3 +9,8 @@ test_cases:
 - expected_values:
     SILVERADO1500_LAT_G: -0.00637
   response: 142AF12805624C2FFFFC
+- expected_values:
+    SILVERADO1500_LAT_G: 0.02548
+  response: |-
+    224C2F
+    142AF12805624C2F0010
