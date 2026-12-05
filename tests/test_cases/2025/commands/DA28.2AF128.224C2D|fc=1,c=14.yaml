@@ -9,3 +9,8 @@ test_cases:
 - expected_values:
     SILVERADO1500_STEER_ANGLE: -2.31
   response: 142AF12805624C2DFF97
+- expected_values:
+    SILVERADO1500_STEER_ANGLE: -2.354
+  response: |-
+    224C2D
+    142AF12805624C2DFF95
