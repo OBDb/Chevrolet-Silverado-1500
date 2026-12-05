@@ -1,0 +1,20 @@
+command_id: DA11.2AF111.222344|fc=1,c=14
+test_cases:
+- expected_values:
+    SILVERADO1500_EOP_ABS_2: 96
+  response: 142AF1110462234418
+- expected_values:
+    SILVERADO1500_EOP_ABS_2: 312
+  response: 142AF111046223444E
+- expected_values:
+    SILVERADO1500_EOP_ABS_2: 316
+  response: 142AF111046223444F
+- expected_values:
+    SILVERADO1500_EOP_ABS_2: 332
+  response: 142AF1110462234453
+- expected_values:
+    SILVERADO1500_EOP_ABS_2: 336
+  response: 142AF1110462234454
+- expected_values:
+    SILVERADO1500_EOP_ABS_2: 364
+  response: 142AF111046223445B

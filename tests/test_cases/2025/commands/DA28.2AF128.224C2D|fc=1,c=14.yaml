@@ -1,0 +1,11 @@
+command_id: DA28.2AF128.224C2D|fc=1,c=14
+test_cases:
+- expected_values:
+    SILVERADO1500_STEER_ANGLE: 5.61
+  response: 142AF12805624C2D00FF
+- expected_values:
+    SILVERADO1500_STEER_ANGLE: 5.676
+  response: 142AF12805624C2D0102
+- expected_values:
+    SILVERADO1500_STEER_ANGLE: -2.31
+  response: 142AF12805624C2DFF97
