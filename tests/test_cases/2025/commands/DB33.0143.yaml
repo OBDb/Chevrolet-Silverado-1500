@@ -1,11 +1,8 @@
 command_id: DB33.0143
 test_cases:
 - expected_values:
-    LOAD_ABS: 47.84314
-  response: 18DAF111044143007A
+    LOAD_ABS: 0
+  response: 18DAF1110441430000
 - expected_values:
-    LOAD_ABS: 62.35294
-  response: 18DAF111044143009F
-- expected_values:
-    LOAD_ABS: 80
-  response: 18DAF11104414300CC
+    LOAD_ABS: 81.96078
+  response: 18DAF11104414300D1
