@@ -1,8 +1,11 @@
 command_id: DB33.010C
 test_cases:
 - expected_values:
-    RPM: 699.25
-  response: 18DAF11104410C0AED
+    RPM: 0
+  response: 18DAF11104410C0000
 - expected_values:
-    RPM: 699.5
-  response: 18DAF11104410C0AEE
+    RPM: 1151.5
+  response: 18DAF11104410C11FE
+- expected_values:
+    RPM: 2818.25
+  response: 18DAF11104410C2C09
