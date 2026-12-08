@@ -1,8 +1,8 @@
 command_id: DA11.2AF111.22002F|fc=1,c=14
 test_cases:
 - expected_values:
-    SILVERADO1500_FLI_DA11: 21.56863
-  response: 142AF1110462002F37
+    SILVERADO1500_FLI_DA11: 17.2549
+  response: 142AF1110462002F2C
 - expected_values:
     SILVERADO1500_FLI_DA11: 54.5098
   response: 142AF1110462002F8B
