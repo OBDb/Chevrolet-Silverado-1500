@@ -1,0 +1,14 @@
+command_id: DA28.2AF128.224C2F|fc=1,c=14
+test_cases:
+- expected_values:
+    SILVERADO1500_LAT_G: 0.00637
+  response: 142AF12805624C2F0004
+- expected_values:
+    SILVERADO1500_LAT_G: 0.01274
+  response: 142AF12805624C2F0008
+- expected_values:
+    SILVERADO1500_LAT_G: -0.02548
+  response: 142AF12805624C2FFFF0
+- expected_values:
+    SILVERADO1500_LAT_G: -0.01911
+  response: 142AF12805624C2FFFF4

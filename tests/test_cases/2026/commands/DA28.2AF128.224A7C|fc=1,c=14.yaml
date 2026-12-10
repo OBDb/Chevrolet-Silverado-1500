@@ -1,0 +1,20 @@
+command_id: DA28.2AF128.224A7C|fc=1,c=14
+test_cases:
+- expected_values:
+    SILVERADO1500_BP: 1000
+  response: 142AF12804624A7C0A
+- expected_values:
+    SILVERADO1500_BP: 1700
+  response: 142AF12804624A7C11
+- expected_values:
+    SILVERADO1500_BP: 2000
+  response: 142AF12804624A7C14
+- expected_values:
+    SILVERADO1500_BP: 2200
+  response: 142AF12804624A7C16
+- expected_values:
+    SILVERADO1500_BP: 2400
+  response: 142AF12804624A7C18
+- expected_values:
+    SILVERADO1500_BP: 2600
+  response: 142AF12804624A7C1A
