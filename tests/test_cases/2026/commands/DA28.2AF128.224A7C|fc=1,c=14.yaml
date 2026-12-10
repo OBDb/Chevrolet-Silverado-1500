@@ -4,6 +4,9 @@ test_cases:
     SILVERADO1500_BP: 1000
   response: 142AF12804624A7C0A
 - expected_values:
+    SILVERADO1500_BP: 1400
+  response: 142AF12804624A7C0E
+- expected_values:
     SILVERADO1500_BP: 1700
   response: 142AF12804624A7C11
 - expected_values:

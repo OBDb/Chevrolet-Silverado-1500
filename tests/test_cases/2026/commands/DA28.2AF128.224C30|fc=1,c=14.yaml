@@ -1,14 +1,29 @@
 command_id: DA28.2AF128.224C30|fc=1,c=14
 test_cases:
 - expected_values:
+    SILVERADO1500_LNG_G: 0
+  response: 142AF12805624C300000
+- expected_values:
     SILVERADO1500_LNG_G: 0.01274
   response: 142AF12805624C300008
 - expected_values:
     SILVERADO1500_LNG_G: 0.01911
   response: 142AF12805624C30000C
 - expected_values:
+    SILVERADO1500_LNG_G: 0.06371
+  response: 142AF12805624C300028
+- expected_values:
+    SILVERADO1500_LNG_G: 0.16565
+  response: 142AF12805624C300068
+- expected_values:
     SILVERADO1500_LNG_G: 0.21025
   response: 142AF12805624C300084
+- expected_values:
+    SILVERADO1500_LNG_G: -0.13379
+  response: 142AF12805624C30FFAC
+- expected_values:
+    SILVERADO1500_LNG_G: -0.12742
+  response: 142AF12805624C30FFB0
 - expected_values:
     SILVERADO1500_LNG_G: -0.01274
   response: 142AF12805624C30FFF8
