@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     SILVERADO1500_EOT_DA11_2: 64
   response: 142AF1110462153E68
+- expected_values:
+    SILVERADO1500_EOT_DA11_2: 72
+  response: 142AF1110462153E70

@@ -33,8 +33,8 @@ test_cases:
 - expected_values:
     SILVERADO1500_DPF_EGT_4: null
   response: |-
-    142AF111100C620078070A05
-    142AF111210C5D0745000055
+    142AF111100C620078070703
+    142AF11121077E0811000055
 - expected_values:
     SILVERADO1500_DPF_EGT_4: null
   response: |-
