@@ -1,6 +1,9 @@
 command_id: DA28.2AF128.224C30|fc=1,c=14
 test_cases:
 - expected_values:
+    SILVERADO1500_LNG_G: 0.01274
+  response: 142AF12805624C300008
+- expected_values:
     SILVERADO1500_LNG_G: 0.01911
   response: 142AF12805624C30000C
 - expected_values:
