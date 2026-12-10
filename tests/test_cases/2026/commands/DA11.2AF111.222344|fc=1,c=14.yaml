@@ -7,5 +7,8 @@ test_cases:
     SILVERADO1500_EOP_ABS_2: 232
   response: 142AF111046223443A
 - expected_values:
+    SILVERADO1500_EOP_ABS_2: 236
+  response: 142AF111046223443B
+- expected_values:
     SILVERADO1500_EOP_ABS_2: 344
   response: 142AF1110462234456

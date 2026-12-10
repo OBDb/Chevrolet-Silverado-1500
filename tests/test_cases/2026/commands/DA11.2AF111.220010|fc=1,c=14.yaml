@@ -1,11 +1,14 @@
 command_id: DA11.2AF111.220010|fc=1,c=14
 test_cases:
 - expected_values:
+    SILVERADO1500_MAF_DA11: 10.13
+  response: 142AF1110562001003F5
+- expected_values:
+    SILVERADO1500_MAF_DA11: 10.19
+  response: 142AF1110562001003FB
+- expected_values:
     SILVERADO1500_MAF_DA11: 10.25
   response: 142AF111056200100401
-- expected_values:
-    SILVERADO1500_MAF_DA11: 17.7
-  response: 142AF1110562001006EA
 - expected_values:
     SILVERADO1500_MAF_DA11: 120.39
   response: 142AF111056200102F07
