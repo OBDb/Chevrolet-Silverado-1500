@@ -4,8 +4,8 @@ test_cases:
     SILVERADO1500_EOT: 10
   response: 142AF1110462005C32
 - expected_values:
-    SILVERADO1500_EOT: 101
-  response: 142AF1110462005C8D
+    SILVERADO1500_EOT: 102
+  response: 142AF1110462005C8E
 - expected_values:
     SILVERADO1500_EOT: 32
   response: |-
