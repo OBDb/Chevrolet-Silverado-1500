@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     SILVERADO1500_FUEL_RATE_DA11: 1.85
   response: 142AF1110562005E0025
+- expected_values:
+    SILVERADO1500_FUEL_RATE_DA11: 17.1
+  response: 142AF1110562005E0156
