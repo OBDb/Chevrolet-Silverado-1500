@@ -1,0 +1,20 @@
+command_id: DA11.2AF111.2220B1|fc=1,c=14
+test_cases:
+- expected_values:
+    SILVERADO1500_FUEL_INJ_CYL_6: 0
+  response: 142AF111056220B10000
+- expected_values:
+    SILVERADO1500_FUEL_INJ_CYL_6: 0.0941
+  response: 142AF111056220B103AD
+- expected_values:
+    SILVERADO1500_FUEL_INJ_CYL_6: 0.1099
+  response: 142AF111056220B1044B
+- expected_values:
+    SILVERADO1500_FUEL_INJ_CYL_6: 0.1101
+  response: 142AF111056220B1044D
+- expected_values:
+    SILVERADO1500_FUEL_INJ_CYL_6: 0.1102
+  response: 142AF111056220B1044E
+- expected_values:
+    SILVERADO1500_FUEL_INJ_CYL_6: 0.1103
+  response: 142AF111056220B1044F

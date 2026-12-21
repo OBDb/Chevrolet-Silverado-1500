@@ -1,6 +1,9 @@
 command_id: DA11.2AF111.22153E|fc=1,c=14
 test_cases:
 - expected_values:
+    SILVERADO1500_EOT_DA11_2: 63
+  response: 142AF1110462153E67
+- expected_values:
     SILVERADO1500_EOT_DA11_2: 74
   response: 142AF1110462153E72
 - expected_values:
