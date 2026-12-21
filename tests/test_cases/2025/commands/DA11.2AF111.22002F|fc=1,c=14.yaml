@@ -4,8 +4,8 @@ test_cases:
     SILVERADO1500_FLI_DA11: 0
   response: 142AF1110462002F00
 - expected_values:
-    SILVERADO1500_FLI_DA11: 99.60784
-  response: 142AF1110462002FFE
+    SILVERADO1500_FLI_DA11: 100
+  response: 142AF1110462002FFF
 - expected_values:
     SILVERADO1500_FLI_DA11: 66.66667
   response: |-
