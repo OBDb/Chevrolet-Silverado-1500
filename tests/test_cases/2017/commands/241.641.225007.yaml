@@ -1,5 +1,8 @@
 command_id: 241.641.225007
 test_cases:
 - expected_values:
+    SILVERADO1500_TP_RR: 211.75
+  response: 641056250070D3C
+- expected_values:
     SILVERADO1500_TP_RR: 222.75
   response: 641056250070DEC

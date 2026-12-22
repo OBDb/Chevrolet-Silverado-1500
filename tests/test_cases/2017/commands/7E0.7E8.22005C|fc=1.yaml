@@ -10,5 +10,11 @@ test_cases:
     SILVERADO1500_EOT_7E0: 59
   response: 7E80462005C63
 - expected_values:
+    SILVERADO1500_EOT_7E0: 72
+  response: 7E80462005C70
+- expected_values:
+    SILVERADO1500_EOT_7E0: 74
+  response: 7E80462005C72
+- expected_values:
     SILVERADO1500_EOT_7E0: 82
   response: 7E80462005C7A

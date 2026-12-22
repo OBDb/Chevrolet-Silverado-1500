@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     SILVERADO1500_VSS: 66
   response: 7E80462000D42
+- expected_values:
+    SILVERADO1500_VSS: null
+  response: 7E80462000DFF
