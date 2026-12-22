@@ -7,5 +7,8 @@ test_cases:
     SILVERADO1500_TP_RL: 211.75
   response: 641056250080D3C
 - expected_values:
+    SILVERADO1500_TP_RL: 214.5
+  response: 641056250080D68
+- expected_values:
     SILVERADO1500_TP_RL: 220
   response: 641056250080DC0
