@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2213AF
+test_cases:
+- expected_values:
+    SILVERADO1500_COOLING_FAN_MOTOR_CMD: 10.98039
+  response: 7E8046213AF1C
+- expected_values:
+    SILVERADO1500_COOLING_FAN_MOTOR_CMD: 11.37255
+  response: 7E8046213AF1D
+- expected_values:
+    SILVERADO1500_COOLING_FAN_MOTOR_CMD: 11.76471
+  response: 7E8046213AF1E

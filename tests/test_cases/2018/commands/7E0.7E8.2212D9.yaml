@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2212D9
+test_cases:
+- expected_values:
+    SILVERADO1500_TOTAL_KNOCK_RETARD: 0
+  response: 7E8046212D900
+- expected_values:
+    SILVERADO1500_TOTAL_KNOCK_RETARD: 0.45
+  response: 7E8046212D901
+- expected_values:
+    SILVERADO1500_TOTAL_KNOCK_RETARD: 2.25
+  response: 7E8046212D905

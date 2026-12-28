@@ -1,0 +1,20 @@
+command_id: 7E2.7EA.221940
+test_cases:
+- expected_values:
+    SILVERADO1500_ATF_T: 44
+  response: 7EA0462194054
+- expected_values:
+    SILVERADO1500_ATF_T: 48
+  response: 7EA0462194058
+- expected_values:
+    SILVERADO1500_ATF_T: 52
+  response: 7EA046219405C
+- expected_values:
+    SILVERADO1500_ATF_T: 54
+  response: 7EA046219405E
+- expected_values:
+    SILVERADO1500_ATF_T: 58
+  response: 7EA0462194062
+- expected_values:
+    SILVERADO1500_ATF_T: 60
+  response: 7EA0462194064

@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22005C|fc=1
+test_cases:
+- expected_values:
+    SILVERADO1500_EOT_7E0: 71
+  response: 7E80462005C6F
+- expected_values:
+    SILVERADO1500_EOT_7E0: 76
+  response: 7E80462005C74
+- expected_values:
+    SILVERADO1500_EOT_7E0: 81
+  response: 7E80462005C79
+- expected_values:
+    SILVERADO1500_EOT_7E0: 83
+  response: 7E80462005C7B
+- expected_values:
+    SILVERADO1500_EOT_7E0: 85
+  response: 7E80462005C7D
+- expected_values:
+    SILVERADO1500_EOT_7E0: 86
+  response: 7E80462005C7E
