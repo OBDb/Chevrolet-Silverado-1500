@@ -10,5 +10,17 @@ test_cases:
     SILVERADO1500_CABIN_AC_HIGH_SIDE_V: 0.86
   response: 7E8046211442B
 - expected_values:
+    SILVERADO1500_CABIN_AC_HIGH_SIDE_V: 0.88
+  response: 7E8046211442C
+- expected_values:
     SILVERADO1500_CABIN_AC_HIGH_SIDE_V: 0.9
   response: 7E8046211442D
+- expected_values:
+    SILVERADO1500_CABIN_AC_HIGH_SIDE_V: 0.92
+  response: 7E8046211442E
+- expected_values:
+    SILVERADO1500_CABIN_AC_HIGH_SIDE_V: 0.96
+  response: '7E80462114430'
+- expected_values:
+    SILVERADO1500_CABIN_AC_HIGH_SIDE_V: 1.76
+  response: '7E80462114458'

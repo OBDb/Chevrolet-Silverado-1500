@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22002F|fc=1
 test_cases:
 - expected_values:
+    SILVERADO1500_FLI: 85.88235
+  response: 7E80462002FDB
+- expected_values:
     SILVERADO1500_FLI: 87.45098
   response: 7E80462002FDF
 - expected_values:
@@ -9,6 +12,9 @@ test_cases:
 - expected_values:
     SILVERADO1500_FLI: 88.23529
   response: 7E80462002FE1
+- expected_values:
+    SILVERADO1500_FLI: 88.62745
+  response: 7E80462002FE2
 - expected_values:
     SILVERADO1500_FLI: 89.01961
   response: 7E80462002FE3

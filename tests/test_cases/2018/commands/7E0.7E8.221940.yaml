@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221940
 test_cases:
 - expected_values:
-    SILVERADO1500_ATF_T_VAR_1: 44
-  response: '7E80462194054'
+    SILVERADO1500_ATF_T_VAR_1: 34
+  response: 7E8046219404A
 - expected_values:
     SILVERADO1500_ATF_T_VAR_1: 60
   response: '7E80462194064'

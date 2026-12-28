@@ -4,6 +4,9 @@ test_cases:
     SILVERADO1500_CLU_SLIP_C3_RING: 1401
   response: 7EA056219D415E4
 - expected_values:
+    SILVERADO1500_CLU_SLIP_C3_RING: 1936.75
+  response: 7EA056219D41E43
+- expected_values:
     SILVERADO1500_CLU_SLIP_C3_RING: 2346.25
   response: 7EA056219D424A9
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     SILVERADO1500_CLU_SLIP_C3_RING: 3140.75
   response: 7EA056219D43113
+- expected_values:
+    SILVERADO1500_CLU_SLIP_C3_RING: 3206.5
+  response: 7EA056219D4321A

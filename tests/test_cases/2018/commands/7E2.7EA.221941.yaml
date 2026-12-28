@@ -4,6 +4,9 @@ test_cases:
     SILVERADO1500_TRANS_ISS: 1567.25
   response: 7EA05621941187D
 - expected_values:
+    SILVERADO1500_TRANS_ISS: 1882.75
+  response: 7EA056219411D6B
+- expected_values:
     SILVERADO1500_TRANS_ISS: 2184.25
   response: 7EA056219412221
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     SILVERADO1500_TRANS_ISS: 3136.5
   response: 7EA056219413102
+- expected_values:
+    SILVERADO1500_TRANS_ISS: 3209.75
+  response: 7EA056219413227
