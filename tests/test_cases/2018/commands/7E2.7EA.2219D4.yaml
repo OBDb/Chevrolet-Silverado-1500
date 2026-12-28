@@ -1,0 +1,23 @@
+command_id: 7E2.7EA.2219D4
+test_cases:
+- expected_values:
+    SILVERADO1500_CLU_SLIP_C3_RING: 1401
+  response: 7EA056219D415E4
+- expected_values:
+    SILVERADO1500_CLU_SLIP_C3_RING: 2346.25
+  response: 7EA056219D424A9
+- expected_values:
+    SILVERADO1500_CLU_SLIP_C3_RING: 2391.25
+  response: 7EA056219D4255D
+- expected_values:
+    SILVERADO1500_CLU_SLIP_C3_RING: 2420
+  response: 7EA056219D425D0
+- expected_values:
+    SILVERADO1500_CLU_SLIP_C3_RING: 2434.5
+  response: 7EA056219D4260A
+- expected_values:
+    SILVERADO1500_CLU_SLIP_C3_RING: 2807.25
+  response: 7EA056219D42BDD
+- expected_values:
+    SILVERADO1500_CLU_SLIP_C3_RING: 3140.75
+  response: 7EA056219D43113

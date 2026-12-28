@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221144
+test_cases:
+- expected_values:
+    SILVERADO1500_CABIN_AC_HIGH_SIDE_V: 0.82
+  response: '7E80462114429'
+- expected_values:
+    SILVERADO1500_CABIN_AC_HIGH_SIDE_V: 0.84
+  response: 7E8046211442A
+- expected_values:
+    SILVERADO1500_CABIN_AC_HIGH_SIDE_V: 0.86
+  response: 7E8046211442B
+- expected_values:
+    SILVERADO1500_CABIN_AC_HIGH_SIDE_V: 0.9
+  response: 7E8046211442D
