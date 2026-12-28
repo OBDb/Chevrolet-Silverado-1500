@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.220042
 test_cases:
 - expected_values:
+    SILVERADO1500_M_CTRL_MODULE_V: 0
+  response: '7E8056200420000'
+- expected_values:
     SILVERADO1500_M_CTRL_MODULE_V: 14.293
   response: 7E80562004237D5
 - expected_values:
@@ -18,3 +21,12 @@ test_cases:
 - expected_values:
     SILVERADO1500_M_CTRL_MODULE_V: 14.493
   response: 7E805620042389D
+- expected_values:
+    SILVERADO1500_M_CTRL_MODULE_V: 14.716
+  response: 7E805620042397C
+- expected_values:
+    SILVERADO1500_M_CTRL_MODULE_V: 14.841
+  response: 7E80562004239F9
+- expected_values:
+    SILVERADO1500_M_CTRL_MODULE_V: 14.866
+  response: 7E8056200423A12

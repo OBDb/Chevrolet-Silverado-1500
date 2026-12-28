@@ -1,6 +1,9 @@
 command_id: 7E2.7EA.221991|fc=1
 test_cases:
 - expected_values:
+    SILVERADO1500_TC_SLIP_VSS_7E2: 10.625
+  response: 7EA056219910055
+- expected_values:
     SILVERADO1500_TC_SLIP_VSS_7E2: 13.125
   response: 7EA056219910069
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     SILVERADO1500_TC_SLIP_VSS_7E2: 381.875
   response: 7EA056219910BEF
+- expected_values:
+    SILVERADO1500_TC_SLIP_VSS_7E2: -31.75
+  response: 7EA05621991FF02

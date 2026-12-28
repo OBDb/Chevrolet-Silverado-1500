@@ -1,5 +1,14 @@
 command_id: 7E0.7E8.22239B
 test_cases:
 - expected_values:
+    SILVERADO1500_ACTIVE_GRILLE_COLD_T: 28
+  response: 7E80462239B1C
+- expected_values:
+    SILVERADO1500_ACTIVE_GRILLE_COLD_T: 152
+  response: 7E80462239B98
+- expected_values:
+    SILVERADO1500_ACTIVE_GRILLE_COLD_T: 216
+  response: 7E80462239BD8
+- expected_values:
     SILVERADO1500_ACTIVE_GRILLE_COLD_T: 220
   response: 7E80462239BDC

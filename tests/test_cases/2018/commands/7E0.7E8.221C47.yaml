@@ -1,8 +1,17 @@
 command_id: 7E0.7E8.221C47
 test_cases:
 - expected_values:
+    SILVERADO1500_14V_POWER_MODULE_V: 0
+  response: 7E804621C4700
+- expected_values:
     SILVERADO1500_14V_POWER_MODULE_V: 14.5
   response: 7E804621C4791
 - expected_values:
     SILVERADO1500_14V_POWER_MODULE_V: 14.6
   response: 7E804621C4792
+- expected_values:
+    SILVERADO1500_14V_POWER_MODULE_V: 15
+  response: 7E804621C4796
+- expected_values:
+    SILVERADO1500_14V_POWER_MODULE_V: 15.1
+  response: 7E804621C4797

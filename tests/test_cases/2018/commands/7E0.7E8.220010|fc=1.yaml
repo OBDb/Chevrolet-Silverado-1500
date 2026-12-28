@@ -1,26 +1,14 @@
 command_id: 7E0.7E8.220010|fc=1
 test_cases:
 - expected_values:
-    SILVERADO1500_MAF: 7.25
-  response: 7E80562001002D5
+    SILVERADO1500_MAF: 6.34
+  response: 7E805620010027A
 - expected_values:
     SILVERADO1500_MAF: 7.61
   response: 7E80562001002F9
 - expected_values:
     SILVERADO1500_MAF: 28.22
   response: 7E8056200100B06
-- expected_values:
-    SILVERADO1500_MAF: 37.51
-  response: 7E8056200100EA7
-- expected_values:
-    SILVERADO1500_MAF: 38.66
-  response: 7E8056200100F1A
-- expected_values:
-    SILVERADO1500_MAF: 44.61
-  response: 7E805620010116D
-- expected_values:
-    SILVERADO1500_MAF: 45.83
-  response: 7E80562001011E7
 - expected_values:
     SILVERADO1500_MAF: 62.4
   response: '7E8056200101860'
